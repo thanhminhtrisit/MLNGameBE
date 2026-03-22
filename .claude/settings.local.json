@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -q \"D:/FPT_U/HK8/MLNGame/be/cnh-hdh-vietnam-2045/docs/Cấu trúc game và hệ số điều chỉnh.docx\")",
+      "Bash(python3 -c \"import zipfile; help\\(zipfile\\)\")",
+      "Bash(unzip -l \"D:/FPT_U/HK8/MLNGame/be/cnh-hdh-vietnam-2045/docs/Cấu trúc game và hệ số điều chỉnh.docx\")",
+      "Bash(rm -rf docx_extract)",
+      "Bash(mkdir docx_extract __NEW_LINE_cbabb11c211cba4f__ for file in \"Cấu trúc game và hệ số điều chỉnh.docx\" \"Giải thích logic game và công thức tính.docx\" \"Danh sách sự kiện game và công thức.docx\" \"Các Kịch Bản Kết Thúc Game Kinh Tế.docx\" \"Bổ sung sự kiện game 4.0.docx\" \"Các Entity cho Game Mô Phỏng Quản Lý.docx\" \"Thiết kế Hệ thống Game CNH-HĐH Việt Nam.docx\")",
+      "Bash(do echo:*)",
+      "Read(//tmp/**)",
+      "Bash(rm -rf *)",
+      "Bash(unzip -q D:/FPT_U/HK8/MLNGame/be/cnh-hdh-vietnam-2045/docs/GameGiaLapThu.txt)",
+      "Read(//d//**)",
+      "Bash(unzip -p \"D:/FPT_U/HK8/MLNGame/be/cnh-hdh-vietnam-2045/docs/Danh sách sự kiện game và công thức.docx\" word/document.xml)",
+      "Bash(mvn compile:*)",
+      "Read(//mnt/d/FPT_U/HK8/MLNGame/be/**)",
+      "Bash(./mvnw compile:*)",
+      "Bash(cmd.exe /c \"mvnw.cmd compile 2>&1\")",
+      "Bash(BASE=\"D:/FPT_U/HK8/MLNGame/be/cnh-hdh-vietnam-2045/src/main/java/com/mln/cnh_hdh_vietnam_2045\" __NEW_LINE_edcd30efe06c4e68__ echo \"=== Files còn lại ===\" find \"$BASE\" -name \"*.java\")",
+      "Bash(./mvnw.cmd compile:*)"
+    ]
+  }
+}
